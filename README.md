@@ -185,11 +185,11 @@
         <sub>Auditable content moderation with neurosymbolic reasoning · PyTorch</sub></td>
       <td width="33%" valign="top"><a href="https://github.com/Juanpacol/VerityAI"><b>VerityAI</b></a><br>
         <sub>Context, memory and verification for AI coding agents · CLI + MCP</sub></td>
-      <td width="33%" valign="top"><a href="https://github.com/Juanpacol/SEPHIROTH"><b>SEPHIROTH</b></a><br>
+      <td width="33%" valign="top"><a href="https://github.com/Juanpacol/SEPHIROTH"><b>SEPHIROTH</b></a> · <a href="https://sephiroth-beta.vercel.app">demo</a><br>
         <sub>AI agents for clinical decision support, with cited evidence · Gemini + MCP</sub></td>
     </tr>
     <tr>
-      <td colspan="3" valign="top"><a href="https://github.com/Juanpacol/LikeJennie-"><b>LikeJennie-</b></a> · <sub>Web design project to practice and showcase my skills in websites and products · React + Node + Supabase</sub></td>
+      <td colspan="3" valign="top"><a href="https://github.com/Juanpacol/LikeJennie-"><b>LikeJennie-</b></a> · <a href="https://like-jennie-seven.vercel.app">demo</a> · <sub>Web design project to practice and showcase my skills in websites and products · React + Node + Supabase</sub></td>
     </tr>
   </tbody>
 </table>

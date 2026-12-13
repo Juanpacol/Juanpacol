@@ -28,32 +28,32 @@ LOGOS = Path(__file__).resolve().parent / "logos"
 W, H = 1180, 610
 INTRO_SECONDS = 3.2
 TRANSITION_SECONDS = 1.3
-LOGO_HOLD_SECONDS = 4.0
+LOGO_HOLD_SECONDS = 3.0
 TRAVELLER_COUNT = 900
 HOLD_PARTICLE_COUNT = 2_400
 SEED = 314159
 LOGO_SUFFIXES = {".png", ".webp"}
 LOGO_ALIASES = {"kube": "kubernetes"}
-PREFERRED_LOGO_ORDER = ("linux", "kubernetes")
+PREFERRED_LOGO_ORDER = ("kubernetes",)
 
 YAML_ROWS = [
     (0, "profile", ""),
     (1, "subject", "Juan Pablo Botero"),
     (1, "role", "Lead AI Engineer"),
-    (1, "origin", "Colombia"),
     (1, "focus", "GenAI · LLMs · MLOps"),
-    (1, "status", "Models · Agents · Production"),
-    (1, "toolchain", "PyTorch · Hugging Face · Terraform"),
+    (1, "now", "AI Native Dev @ Aztia"),
+    (0, "highlights", ""),
+    (1, "omegahack", "1st place · 2026"),
+    (1, "meta", "Top 100 · 2026"),
+    (1, "nasa", "Top 9 · Medellín local"),
     (0, "stack", ""),
-    (1, "cloud", "AWS · Azure · GCP"),
-    (1, "containers", "Kubernetes · Docker"),
-    (1, "iac", "Terraform"),
-    (1, "ai_ml", "PyTorch · LLMs · RAG"),
-    (1, "automation", "Python · Go · Rust · TypeScript · SQL"),
+    (1, "ai", "PyTorch · Hugging Face · RAG"),
+    (1, "cloud", "AWS · Azure · GCP · K8s"),
+    (1, "code", "Python · Go · Rust · TypeScript"),
     (0, "contact", ""),
-    (1, "linkedin", "/in/juan-pablo-botero"),
+    (1, "open_to", "AI roles · collabs"),
+    (1, "linkedin", "/in/juan-pablo-botero-442580257"),
     (1, "github", "Juanpacol"),
-    (1, "timezone", "UTC-5 · Colombia"),
 ]
 
 THEMES = {
@@ -322,7 +322,7 @@ def render_svg(
 
     # Three seconds of portrait, then transitions and full-logo holds. Returning
     # to the portrait keeps the loop seamless.
-    times = [0.0, 3.0]
+    times = [0.0, 8.0]
     frames = [source, source]
     for target in targets:
         times.extend((times[-1] + TRANSITION_SECONDS,

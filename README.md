@@ -19,6 +19,18 @@
 
 ---
 
+## `$ now`
+
+<div align="center">
+
+<code>├─ ◉ AI Native Developer @ Aztia</code><br>
+<code>├─ ⚙ Building agentic tooling:</code> <a href="https://github.com/Juanpacol/VerityAI">VerityAI</a> · <a href="https://github.com/Juanpacol/NeuroSymbolic-Policy-Engine">NeuroSymbolic Policy Engine</a><br>
+<code>╰─ 🛰 Recently: Team Lead at NASA Space Apps 2026</code> · <a href="https://github.com/Juanpacol/TEA-8">TEA-8</a>
+
+</div>
+
+---
+
 ## `$ whoami`
 
 <p align="center">

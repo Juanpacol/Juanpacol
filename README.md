@@ -31,7 +31,7 @@
     </tr>
     <tr>
       <td><code>building</code></td>
-      <td>More projects: <a href="https://github.com/Juanpacol/VerityAI">VerityAI</a> · <a href="https://github.com/Juanpacol/NeuroSymbolic-Policy-Engine">NeuroSymbolic Policy Engine</a></td>
+      <td>New projects</td>
     </tr>
     <tr>
       <td><code>creating</code></td>

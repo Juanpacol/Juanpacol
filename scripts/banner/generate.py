@@ -21,7 +21,6 @@ from scipy.spatial.distance import cdist
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "assets/source/portrait.png"
 ASSETS = ROOT / "assets"
 LOGOS = Path(__file__).resolve().parent / "logos"
 
@@ -34,7 +33,7 @@ HOLD_PARTICLE_COUNT = 2_400
 SEED = 314159
 LOGO_SUFFIXES = {".png", ".webp"}
 LOGO_ALIASES = {"kube": "kubernetes"}
-PREFERRED_LOGO_ORDER = ("kubernetes",)
+PREFERRED_LOGO_ORDER = ("python", "pytorch", "kubernetes", "docker", "terraform")
 
 YAML_ROWS = [
     (0, "profile", ""),
@@ -180,49 +179,9 @@ def floyd_steinberg(gray: np.ndarray) -> np.ndarray:
     return out
 
 
-def portrait_points(theme: str, rng: np.random.Generator) -> np.ndarray:
-    """Return sampled x/y banner coordinates from a 300x340 dither grid."""
-    source = Image.open(SOURCE).convert("RGBA")
-    # Tighter head + shoulders crop so face detail fills the VISUAL.MAP frame.
-    w, h = source.size
-    crop_w = int(w * 0.60)
-    crop_h = int(crop_w * (340 / 300))
-    left = (w - crop_w) // 2
-    top = int(h * 0.08)
-    crop = source.crop((left, top, left + crop_w, top + crop_h)).resize((300, 340), Image.Resampling.LANCZOS)
-    rgb = crop.convert("RGB")
-    alpha = np.asarray(crop.getchannel("A"), dtype=np.float32) / 255.0
-
-    # Put the portrait over a solid background to process lighting
-    if theme == "dark":
-        bg = Image.new("RGBA", crop.size, "black")
-        bg.alpha_composite(crop)
-        prepared = ImageOps.grayscale(bg.convert("RGB"))
-        prepared = ImageOps.autocontrast(prepared, cutoff=1)
-        prepared = ImageEnhance.Contrast(prepared).enhance(1.35)
-        prepared = ImageEnhance.Brightness(prepared).enhance(1.05)
-        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=2.0, percent=160, threshold=1))
-        select_lit = True
-    else:
-        bg = Image.new("RGBA", crop.size, "white")
-        bg.alpha_composite(crop)
-        prepared = ImageOps.grayscale(bg.convert("RGB"))
-        prepared = ImageOps.autocontrast(prepared, cutoff=1)
-        prepared = ImageEnhance.Contrast(prepared).enhance(1.25)
-        prepared = ImageEnhance.Brightness(prepared).enhance(1.05)
-        prepared = prepared.filter(ImageFilter.UnsharpMask(radius=2.0, percent=150, threshold=1))
-        select_lit = False
-
-    bits = floyd_steinberg(np.asarray(prepared))
-    active = bits if select_lit else ~bits
-    if theme == "dark":
-        active &= alpha > 0.08
-
-    # Keep the full 300×340 lattice — skipping 2×2 cells was the soft/blurry look.
-    ys, xs = np.where(active)
-    if len(xs) == 0:
-        return np.zeros((0, 2), dtype=np.float32)
-    points = np.column_stack((74 + xs, 154 + ys)).astype(np.float32)
+def base_points(logo: Image.Image, rng: np.random.Generator) -> np.ndarray:
+    """Dense dot cloud of the first logo; it is the resting shape of the loop."""
+    points = logo_silhouette_points(logo)
     if len(points) > 18000:
         points = points[rng.choice(len(points), 18000, replace=False)]
     return points
@@ -322,7 +281,7 @@ def render_svg(
 
     # Three seconds of portrait, then transitions and full-logo holds. Returning
     # to the portrait keeps the loop seamless.
-    times = [0.0, 8.0]
+    times = [0.0, 3.0]
     frames = [source, source]
     for target in targets:
         times.extend((times[-1] + TRANSITION_SECONDS,
@@ -523,26 +482,23 @@ def render_svg(
 
 
 def main() -> None:
-    if not SOURCE.exists():
-        raise SystemExit(f"Missing source portrait: {SOURCE}")
     ASSETS.mkdir(parents=True, exist_ok=True)
     logos = make_logos()
 
     portraits: dict[str, np.ndarray] = {}
     for index, theme in enumerate(THEMES):
         rng = np.random.default_rng(SEED + index)
-        points = portrait_points(theme, rng)
-        portraits[theme] = points
+        portraits[theme] = base_points(next(iter(logos.values())), rng)
 
     for index, theme in enumerate(THEMES):
         rng = np.random.default_rng(SEED + 100 + index)
         sampled = {
             name: sample_logo_points(image, rng, TRAVELLER_COUNT)
-            for name, image in logos.items()
+            for name, image in list(logos.items())[1:]
         }
         hold_particles = {
             name: sample_logo_points(image, rng, HOLD_PARTICLE_COUNT)
-            for name, image in logos.items()
+            for name, image in list(logos.items())[1:]
         }
         svg = render_svg(theme, portraits[theme], sampled, hold_particles, rng)
         output = ASSETS / f"banner-{theme}.v9.svg"

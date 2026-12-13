@@ -23,9 +23,26 @@
 
 <div align="center">
 
-<code>├─ ◉ AI Native Developer @ Aztia</code><br>
-<code>├─ ⚙ Building agentic tooling:</code> <a href="https://github.com/Juanpacol/VerityAI">VerityAI</a> · <a href="https://github.com/Juanpacol/NeuroSymbolic-Policy-Engine">NeuroSymbolic Policy Engine</a><br>
-<code>╰─ 🛰 Recently: Team Lead at NASA Space Apps 2026</code> · <a href="https://github.com/Juanpacol/TEA-8">TEA-8</a>
+<table cellpadding="10">
+  <tbody>
+    <tr>
+      <td><code>work</code></td>
+      <td>AI Native Developer @ Aztia<br>Data Operator @ Genius Sports</td>
+    </tr>
+    <tr>
+      <td><code>building</code></td>
+      <td>More projects: <a href="https://github.com/Juanpacol/VerityAI">VerityAI</a> · <a href="https://github.com/Juanpacol/NeuroSymbolic-Policy-Engine">NeuroSymbolic Policy Engine</a></td>
+    </tr>
+    <tr>
+      <td><code>creating</code></td>
+      <td>UGC Creator · <a href="https://www.instagram.com/itsjuanwoo">@itsjuanwoo</a></td>
+    </tr>
+    <tr>
+      <td><code>competing</code></td>
+      <td>Hackathons</td>
+    </tr>
+  </tbody>
+</table>
 
 </div>
 

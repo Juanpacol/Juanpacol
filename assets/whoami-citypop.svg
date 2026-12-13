@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">Juan Pablo Botero — Lead AI Engineer</title>
+  <desc id="desc">A city-pop styled terminal profile card with Juan Pablo's location, mission and technical focus.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#E11D2E"/>
+      <stop offset="1" stop-color="#7A1F28"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="960" height="390" rx="18" fill="#0d0d0f"/>
+  <rect x="9" y="9" width="942" height="372" rx="13" fill="none" stroke="url(#sky)" stroke-width="2"/>
+  <circle cx="35" cy="35" r="5" fill="#ef4b5b"/>
+  <circle cx="54" cy="35" r="5" fill="#f5f5f5"/>
+  <circle cx="73" cy="35" r="5" fill="#f1a3aa"/>
+  <text x="98" y="41" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Juanpacol  ·  profile shell  ·  online</text>
+  <path d="M29 58H931" stroke="#2a2a30"/>
+
+  <rect x="29" y="78" width="594" height="271" rx="9" fill="#141417" stroke="#E11D2E" stroke-width="1.5"/>
+  <text x="48" y="111" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">❯ whoami</text>
+  <text x="48" y="143" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">juan_pablo</text>
+  <text x="206" y="143" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">—</text>
+  <text x="231" y="143" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Lead AI Engineer</text>
+
+  <path d="M48 166H604" stroke="#2a2a30"/>
+  <text x="48" y="196" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">context:</text>
+  <text x="166" y="196" fill="#E11D2E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">Colombia  🇨🇴</text>
+  <text x="48" y="225" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">mission:</text>
+  <text x="166" y="225" fill="#f1a3aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">taking AI and systems to production</text>
+
+  <text x="48" y="267" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700">❯ ls expertise/</text>
+  <text x="48" y="299" fill="#ef4b5b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">ai-cloud/</text>
+  <text x="214" y="299" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">AWS · Azure · GCP</text>
+  <text x="48" y="326" fill="#ef4b5b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">platform/</text>
+  <text x="214" y="326" fill="#b8b9ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">LLMs · MLOps · K8s · Terraform</text>
+
+  <rect x="651" y="78" width="280" height="271" rx="9" fill="#141417" stroke="#E11D2E" stroke-width="1.5"/>
+  <text x="674" y="111" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">ai runtime</text>
+  <circle cx="791" cy="203" r="56" fill="#ef4b5b" opacity=".95"/>
+  <path d="M674 202H908M674 216H908M674 230H908M674 244H908M674 258H908" stroke="#141417" stroke-width="5" opacity=".9"/>
+  <path d="M674 277C711 247 746 303 785 272S861 249 908 281" fill="none" stroke="#f5f5f5" stroke-width="3" filter="url(#glow)"/>
+  <path d="M674 294C716 264 746 320 789 289S862 270 908 298" fill="none" stroke="#E11D2E" stroke-width="2"/>
+  <text x="674" y="326" fill="#8f91a8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">status: solo viviendo</text>
+</svg>

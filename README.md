@@ -1,78 +1,198 @@
 <div align="center">
-  <img height="150" src="https://i.pinimg.com/736x/d6/6c/a0/d66ca0f71d2691751ed530b8de9fc551.jpg" />
+
+<!-- LOCAL CITY-POP BANNER -->
+<a href="https://github.com/Juanpacol">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
+    <img src="assets/banner-light.v9.svg" width="960" alt="Juan Pablo Botero's profile, Lead AI Engineer">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://github.com/Juanpacol">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=26&amp;duration=2600&amp;pause=900&amp;color=E11D2E&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Juan+Pablo+Botero+%E2%80%94+Lead+AI+Engineer;Generative+AI+%7C+LLMs+%7C+MLOps;Python+%E2%80%A2+Cloud+%E2%80%A2+Kubernetes;Solo+viviendo." alt="Animated banner with AI engineer profile">
+</a>
+
 </div>
 
-<h1 align="center">hey there 👋 I'm Juan Pablo</h1>
+---
 
-<p align="center">AI Engineer & Machine Learning — 3+ years of experience · Hackathon winner · Contributor to international open-source projects · Constant learner</p>
+## `$ whoami`
+
+<p align="center">
+  <img src="assets/whoami-citypop.svg" width="960" alt="Terminal-style profile card for Juan Pablo Botero, Lead AI Engineer">
+</p>
+
+<br>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/juan-pablo-botero-442580257/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
+
+## `$ cat tech-stack.yaml`
+
+<table cellpadding="14">
+  <thead>
+    <tr>
+      <th colspan="2" align="left"><code>juanpacol:~$ cat tech-stack.yaml</code></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top"><code>├─ ✦ ai_ml:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Python, PyTorch y TensorFlow"><br>
+        <sub><code>PyTorch · TensorFlow · Hugging Face · LLMs · RAG</code></sub>
+      </td>
+      <td width="50%" valign="top"><code>├─ ☁ cloud_infrastructure:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=aws,azure,gcp" alt="AWS, Azure y GCP"><br>
+        <sub><code>AWS · Azure · GCP</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top"><code>├─ ⚙ containers_iac:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,githubactions" alt="Kubernetes, Docker, Terraform y GitHub Actions"><br>
+        <sub><code>Kubernetes · Docker · Terraform · GitHub Actions</code></sub>
+      </td>
+      <td valign="top"><code>├─ ✧ languages:</code><br><br>
+        <img src="https://skillicons.dev/icons?i=python,go,rust,typescript,postgres,bash" alt="Python, Go, Rust, TypeScript, SQL y Bash"><br>
+        <sub><code>Python · Go · Rust · TypeScript · SQL · Bash</code></sub>
+      </td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="2"><code>status: ready&nbsp;&nbsp;·&nbsp;&nbsp;environment: production</code></td>
+    </tr>
+  </tfoot>
+</table>
+
+</div>
+
+---
+
+## `$ cat certifications.txt`
+
+<div align="center">
+
+<table cellpadding="14">
+  <tbody>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.linkedin.com/in/juan-pablo-botero-442580257/details/certifications/"><img src="https://skillicons.dev/icons?i=aws&theme=dark" height="72" alt="AWS"></a><br><br>
+        <b>AWS Certified Cloud Practitioner</b><br>
+        <sub>Amazon Web Services · Apr 2026 · valid until Apr 2029</sub>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <a href="https://www.linkedin.com/in/juan-pablo-botero-442580257/details/certifications/">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/ffffff">
+            <img src="https://cdn.simpleicons.org/anthropic/191919" height="72" alt="Anthropic">
+          </picture>
+        </a><br><br>
+        <b>Claude Partner Badge: Claude Code</b><br>
+        <sub>Anthropic · Dec 2026 · valid until Jun 2027</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+---
+
+## `$ git log --oneline --hackathons`
+
+<div align="center">
+
+<table cellpadding="14">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top"><code>🥇 OmegaHack 2026 · Medellín</code><br><sub><code>First place · Grupo NOVA, EAFIT</code></sub><br><br>
+        <b>Automated intake of PQRSD</b> (citizen petitions, complaints and claims) for the Medellín city government<br>
+        <sub>Automated system to improve PQRSD intake and reduce processing time and cost · multi-agent system with orchestration, built in Rust, deployed on AWS</sub><br>
+        <img src="https://skillicons.dev/icons?i=rust,aws" height="32" alt="Rust y AWS">
+      </td>
+      <td width="50%" valign="top"><code>🏆 Meta Hackathon · 2026</code><br><sub><code>Top 100</code></sub><br><br>
+        <a href="https://github.com/Juanpacol/Ether"><b>Ether</b></a> ⭐ 46 · <a href="https://ether-self-five.vercel.app">demo</a><br>
+        <sub>AI second opinion for brain tumors on MRI scans · radiomics + EfficientNet</sub><br>
+        <img src="https://skillicons.dev/icons?i=python,pytorch" height="32" alt="Python y PyTorch">
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="assets/photos/tile-omegahack.webp" width="380" alt="Juan Pablo with the first place trophy at OmegaHack 2026"></td>
+      <td align="center"><a href="https://ether-self-five.vercel.app"><img src="assets/photos/tile-ether.webp" width="380" alt="Ether landing page"></a></td>
+    </tr>
+    <tr>
+      <td valign="top"><code>🛰 NASA Space Apps · 2026</code><br><sub><code>Top 9 · Medellín local round · Team Lead</code></sub><br><br>
+        <a href="https://github.com/Juanpacol/TEA-8"><b>TEA-8</b></a> · <a href="https://tea-8.vercel.app">demo</a><br>
+        <sub>Crop rotation decisions backed by real NASA and USDA data</sub><br>
+        <img src="https://skillicons.dev/icons?i=typescript,react" height="32" alt="TypeScript y React">
+      </td>
+      <td valign="top"><code>🇨🇴 Colombia 5.0 · Antioquia · 2026</code><br><sub><code>Project recognition diploma</code></sub><br><br>
+        <b>Landslide anticipation</b> on Medellín hillsides<br>
+        <sub>ML model linking seismic activity with water indices to anticipate possible landslides in the most vulnerable districts (comunas) · RAG chatbot · informational KPI dashboard · hackathon prototype</sub><br>
+        <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python">
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="assets/photos/tile-nasa.webp" width="380" alt="Juan Pablo at NASA Space Apps Challenge Medellín"></td>
+      <td align="center"><img src="assets/photos/tile-colombia50.webp" width="380" alt="Receiving the recognition diploma at Colombia 5.0"></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+---
+
+## `$ ls projects/`
+
+<div align="center">
+
+<table cellpadding="14">
+  <tbody>
+    <tr>
+      <td width="33%" valign="top"><a href="https://github.com/Juanpacol/NeuroSymbolic-Policy-Engine"><b>NeuroSymbolic-Policy-Engine</b></a><br>
+        <sub>Auditable content moderation with neurosymbolic reasoning · PyTorch</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/Juanpacol/VerityAI"><b>VerityAI</b></a><br>
+        <sub>Context, memory and verification for AI coding agents · CLI + MCP</sub></td>
+      <td width="33%" valign="top"><a href="https://github.com/Juanpacol/SEPHIROTH"><b>SEPHIROTH</b></a><br>
+        <sub>AI agents for clinical decision support, with cited evidence · Gemini + MCP</sub></td>
+    </tr>
+    <tr>
+      <td colspan="3" valign="top"><a href="https://github.com/Juanpacol/LikeJennie-"><b>LikeJennie-</b></a> · <sub>Web design project to practice and showcase my skills in websites and products · React + Node + Supabase</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+---
+
+<!-- SOCIALS -->
+## `$ connect --socials`
+
+<div align="center">
+
+<a href="https://www.instagram.com/itsjuanwoo">
+  <img src="https://img.shields.io/badge/Instagram-E11D2E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>&nbsp;&nbsp;
+<a href="https://www.tiktok.com/@itsjuanwoo">
+  <img src="https://img.shields.io/badge/TikTok-E11D2E?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
+</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/juan-pablo-botero-442580257/">
+  <img src="https://img.shields.io/badge/LinkedIn-E11D2E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>&nbsp;&nbsp;
+<a href="https://github.com/Juanpacol">
+  <img src="https://img.shields.io/badge/GitHub-E11D2E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
 </div>
 
 <br>
 
-> [!TIP]
-> I build **AI Engineering** systems end-to-end: multi-model agent harnesses, RAG, fine-tuning, and system design for production AI — from backend to deployment, mostly with free and open-source tooling. Open to collaborating on interesting projects — reach out on LinkedIn.
-
-#### 🛠 Core Stack
-
-![](https://skillicons.dev/icons?i=python,rust,pytorch,tensorflow,aws,gcp)
-
-<div>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<div align="center">
+<sub>From Colombia · @Juanpacol · Solo viviendo.</sub>
+<br>
+<sub>Style inspired by <a href="https://github.com/macu-dev">macu-dev</a>.</sub>
 </div>
-
-#### 🧠 Focus Areas
-
-<div>
-  <img src="https://img.shields.io/badge/Neural%20Networks-343b41?style=for-the-badge" alt="Neural Networks" />
-  <img src="https://img.shields.io/badge/Fine--Tuning-343b41?style=for-the-badge" alt="Fine-Tuning" />
-  <img src="https://img.shields.io/badge/Agent%20%2F%20Model%20Harness-343b41?style=for-the-badge" alt="Agent / Model Harness" />
-  <img src="https://img.shields.io/badge/System%20Design-343b41?style=for-the-badge" alt="System Design" />
-  <img src="https://img.shields.io/badge/Solution%20Architecture-343b41?style=for-the-badge" alt="Solution Architecture" />
-</div>
-
-#### 📊 Stats
-
-<a href="#stats" align="center">
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=Juanpacol&count_private=true&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=00000000"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=Juanpacol&count_private=true&show_icons=true&include_all_commits=true&theme=default&hide_border=true&bg_color=00000000"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img src="https://github-readme-stats.vercel.app/api?username=Juanpacol&count_private=true&show_icons=true&include_all_commits=true&theme=transparent" />
-  </picture>
-</a>
-
-#### 🚀 Featured Projects
-
-| Project | Description | Stars | Forks |
-|:---|:---|:---|:---|
-| [CodeMentor](https://github.com/Juanpacol/CodeMentor-) | Web platform for programming logic (PSeInt/Python) built for INEM José Félix de Restrepo — and also a reference AI Engineering project: a multi-model harness with routing and fallback, pedagogical RAG, human-supervised agents, and reusable skills exposed via MCP. | ![Stars](https://img.shields.io/github/stars/Juanpacol/CodeMentor-?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/CodeMentor-?style=flat-square&labelColor=343b41) |
-| [SEPHIROTH](https://github.com/Juanpacol/SEPHIROTH) | Local-first Clinical AI Intelligence Platform: specialized agents running on a local Ollama model extract clinical entities, analyze medical images, screen drug interactions, and retrieve cited evidence from clinical guidelines and PubMed. | ![Stars](https://img.shields.io/github/stars/Juanpacol/SEPHIROTH?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/SEPHIROTH?style=flat-square&labelColor=343b41) |
-| [Nausica](https://github.com/Juanpacol/Nausica-NPL) | Neuro-symbolic architecture for interpretable clinical decision support, applied to OCD: real-time cognitive distortion detection and evidence-based CBT recommendations, combining an LLM, neural networks, knowledge graphs, and symbolic verification. | ![Stars](https://img.shields.io/github/stars/Juanpacol/Nausica-NPL?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/Nausica-NPL?style=flat-square&labelColor=343b41) |
-| [Rocket Elevators Dashboard](https://github.com/Juanpacol/rocket-elevators-dashboard) | Operations dashboard for monitoring a 45K+ elevator fleet: compliance tracking, inspections, incident management, risk scoring, and a multi-agent chatbot for operational and technical queries. | ![Stars](https://img.shields.io/github/stars/Juanpacol/rocket-elevators-dashboard?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/rocket-elevators-dashboard?style=flat-square&labelColor=343b41) |
-| [TEYVA](https://github.com/Juanpacol/teyva) | Platform to monitor and estimate landslide risk in Medellín: integrates real data, a predictive model, an API, a web dashboard, and a conversational assistant powered by Ollama. | ![Stars](https://img.shields.io/github/stars/Juanpacol/teyva?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/teyva?style=flat-square&labelColor=343b41) |
-| [Nab](https://github.com/Juanpacol/Nab-) | AI-powered job search automation platform: aggregates job listings, generates tailored resumes and cover letters, enables one-swipe applications, and provides a tracking dashboard. Turborepo/pnpm monorepo (Next.js + NestJS). | ![Stars](https://img.shields.io/github/stars/Juanpacol/Nab-?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/Nab-?style=flat-square&labelColor=343b41) |
-| [Dazai Detector](https://github.com/Juanpacol/Dazai-Detector-) | Explainable credit card fraud detection platform: hybrid DBSCAN + XGBoost detection, SHAP-based explainability, an investigation chat backed by real sources, and automated high-risk reports. | ![Stars](https://img.shields.io/github/stars/Juanpacol/Dazai-Detector-?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/Dazai-Detector-?style=flat-square&labelColor=343b41) |
-| [VerityAI](https://github.com/Juanpacol/VerityAI) | Neuro-symbolic code verification: LLM-generated code + formal proofs + explainability. | ![Stars](https://img.shields.io/github/stars/Juanpacol/VerityAI?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/VerityAI?style=flat-square&labelColor=343b41) |
-| [Serverless Customer Analytics ETL](https://github.com/Juanpacol/customer-analytics-etl-pipeline) | End-to-end serverless Data Engineering pipeline for customer sentiment analysis, built on AWS Lambda, S3, and PostgreSQL, with Power BI visualization. | ![Stars](https://img.shields.io/github/stars/Juanpacol/customer-analytics-etl-pipeline?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Juanpacol/customer-analytics-etl-pipeline?style=flat-square&labelColor=343b41) |
-
-#### 👨‍💻 About Me
-
-AI Engineer with 3+ years of experience, hackathon winner, contributor to international open-source projects, and a constant learner — always exploring new techniques in ML and AI systems.
-
-**Fun facts:**
-- 🏋️ I go to the gym
-- 📚 I love learning new technologies
-- 📈 I'm interested in data, finance, and sports analytics
-- 🤝 I enjoy connecting with new people and ideas

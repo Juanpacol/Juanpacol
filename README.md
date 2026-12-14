@@ -38,11 +38,23 @@ Most AI demos die in a notebook. Mine ship.
 <summary><b>Certifications</b></summary>
 <br>
 
-**AWS Certified Cloud Practitioner**<br>
-<sub>Amazon Web Services · Apr 2026 · valid until Apr 2029</sub>
-
-**Claude Partner Badge: Claude Code**<br>
-<sub>Anthropic · Dec 2026 · valid until Jun 2027</sub>
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="56" alt="AWS"><br>
+      <b>AWS Certified Cloud Practitioner</b><br>
+      <sub>Amazon Web Services · Apr 2026 · valid until Apr 2029</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/ffffff">
+        <img src="https://cdn.simpleicons.org/anthropic/191919" height="56" alt="Anthropic">
+      </picture><br>
+      <b>Claude Partner Badge: Claude Code</b><br>
+      <sub>Anthropic · Dec 2026 · valid until Jun 2027</sub>
+    </td>
+  </tr>
+</table>
 
 </details>
 

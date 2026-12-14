@@ -24,8 +24,6 @@ Most AI demos die in a notebook. Mine ship.
 
 <sub>1st place OmegaHack · Top 100 Meta Hackathon · Top 9 NASA Space Apps</sub>
 
-[**See how it works →**](https://itsjuanwoo.vercel.app)
-
 <br>
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,rust,go,typescript,aws,azure,gcp,kubernetes,docker,terraform&perline=11" width="560" alt="Python, PyTorch, Rust, Go, TypeScript, AWS, Azure, GCP, Kubernetes, Docker, Terraform">

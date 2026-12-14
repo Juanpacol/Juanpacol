@@ -5,7 +5,7 @@
 **AI Engineer**<br>
 Most AI demos die in a notebook. Mine ship.
 
-[**Portfolio**](https://itsjuanwoo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/juan-pablo-botero-442580257/) · [Instagram](https://www.instagram.com/itsjuanwoo) · [Email](mailto:juanpabloboteroespinosa@gmail.com)
+[**See my portfolio →**](https://itsjuanwoo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/juan-pablo-botero-442580257/) · [Instagram](https://www.instagram.com/itsjuanwoo) · [Email](mailto:juanpabloboteroespinosa@gmail.com)
 
 <br>
 

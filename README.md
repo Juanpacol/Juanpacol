@@ -9,13 +9,22 @@ Most AI demos die in a notebook. Mine ship.
 
 <br>
 
+<h3>How I can help</h3>
+
 <table>
   <tr>
-    <td align="center" valign="top" width="33%"><h3>1st place</h3>OmegaHack<br><sub>Citizen requests, Medellín</sub></td>
-    <td align="center" valign="top" width="33%"><h3>Top 100</h3>Meta Hackathon<br><sub><a href="https://github.com/Juanpacol/Ether">Ether</a> · brain MRI AI</sub></td>
-    <td align="center" valign="top" width="33%"><h3>Top 9</h3>NASA Space Apps<br><sub><a href="https://github.com/Juanpacol/TEA-8">TEA-8</a> · NASA crop data</sub></td>
+    <td valign="top" width="50%"><b>Your complete digital product</b><br><sub>Web or app with a database and admin panel, in the cloud.</sub></td>
+    <td valign="top" width="50%"><b>AI for your business</b><br><sub>AI assistants and automations you can verify.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Cloud and infrastructure</b><br><sub>I deploy and organize your system on AWS or GCP.</sub></td>
+    <td valign="top"><b>Prototypes ready to show</b><br><sub>From idea to working demo, before over-investing.</sub></td>
   </tr>
 </table>
+
+<sub>1st place OmegaHack · Top 100 Meta Hackathon · Top 9 NASA Space Apps</sub>
+
+[**See how it works →**](https://itsjuanwoo.vercel.app)
 
 <br>
 

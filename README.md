@@ -28,7 +28,7 @@ Most AI demos die in a notebook. Mine ship.
 
 <br>
 
-<sub>Python · PyTorch · Rust · Go · TypeScript · AWS · Azure · GCP · Kubernetes · Docker · Terraform</sub>
+<img src="https://skillicons.dev/icons?i=python,pytorch,rust,go,typescript,aws,azure,gcp,kubernetes,docker,terraform&perline=11" width="560" alt="Python, PyTorch, Rust, Go, TypeScript, AWS, Azure, GCP, Kubernetes, Docker, Terraform">
 
 <br>
 

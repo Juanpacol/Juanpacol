@@ -32,6 +32,8 @@ Most AI demos die in a notebook. Mine ship.
 
 <br>
 
+<br>
+
 <details>
 <summary><b>Certifications</b></summary>
 <br>

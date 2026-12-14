@@ -3,7 +3,7 @@
 # Juan Pablo Botero
 
 **AI Engineer**<br>
-I take AI from demo to production, no hype.
+Most AI demos die in a notebook. Mine ship.
 
 [**Portfolio**](https://itsjuanwoo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/juan-pablo-botero-442580257/) · [Instagram](https://www.instagram.com/itsjuanwoo) · [Email](mailto:juanpabloboteroespinosa@gmail.com)
 
@@ -11,9 +11,9 @@ I take AI from demo to production, no hype.
 
 <table>
   <tr>
-    <td align="center" width="33%"><h3>1st place</h3>OmegaHack 2026<br><sub>AI for citizen requests, Medellín</sub></td>
-    <td align="center" width="33%"><h3>Top 100</h3>Meta Hackathon 2026<br><sub><a href="https://github.com/Juanpacol/Ether">Ether</a> · AI second opinion on brain MRI</sub></td>
-    <td align="center" width="33%"><h3>Top 9</h3>NASA Space Apps 2026<br><sub><a href="https://github.com/Juanpacol/TEA-8">TEA-8</a> · crops backed by NASA data</sub></td>
+    <td align="center" width="33%"><h3>1st place</h3>OmegaHack 2026<br><sub>Citizen requests, Medellín</sub></td>
+    <td align="center" width="33%"><h3>Top 100</h3>Meta Hackathon 2026<br><sub><a href="https://github.com/Juanpacol/Ether">Ether</a> · brain MRI second opinion</sub></td>
+    <td align="center" width="33%"><h3>Top 9</h3>NASA Space Apps 2026<br><sub><a href="https://github.com/Juanpacol/TEA-8">TEA-8</a> · NASA crop data</sub></td>
   </tr>
 </table>
 
